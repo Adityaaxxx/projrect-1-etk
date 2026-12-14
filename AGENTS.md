@@ -1,0 +1,46 @@
+<!-- anvil:begin (managed by `anvil install`; edit outside this block) -->
+## ANVIL engineering harness
+
+ANVIL installed these project instructions. Prefer evidence over assumption: never claim a check passed unless it was run.
+
+### Always-on rules
+
+- **Agents** — How agents should collaborate, delegate and stay within scope (`.anvil/harness/rules/common/agents.md`)
+- **Coding Style** — General code style: clarity, small units, explicit errors (`.anvil/harness/rules/common/coding-style.md`)
+- **Documentation** — Keep docs accurate when behavior changes (`.anvil/harness/rules/common/documentation.md`)
+- **Evidence First** — Evidence-first reporting for every agent action (`.anvil/harness/rules/common/evidence.md`)
+- **Git** — Commit and branch hygiene (`.anvil/harness/rules/common/git.md`)
+- **Performance** — Performance hygiene and measurement (`.anvil/harness/rules/common/performance.md`)
+- **Security** — Baseline security rules for code and agent configuration (`.anvil/harness/rules/common/security.md`)
+- **Testing** — Testing expectations for every behavior change (`.anvil/harness/rules/common/testing.md`)
+
+### Specialist roles
+
+When a task matches a role, read `.anvil/harness/agents/<role>.md` and follow it.
+
+- **api-contract-reviewer**: Reviews HTTP, GraphQL, gRPC and webhook contract diffs for breaking…
+- **api-designer**: Designs and reviews HTTP/RPC APIs
+- **architect**: Evaluates module boundaries, interfaces and trade-offs
+- **build-error-resolver**: Fixes failing builds, type errors and lint failures with the smallest…
+- **ci-security-reviewer**: Reviews CI/CD workflows for token scope, unpinned actions, dangerous…
+- **code-reviewer**: Reviews changes for correctness, security, data integrity, performance…
+- **concurrency-reviewer**: Reviews async code, workers, locks and shared state for race…
+- **context-optimizer**: Reduces what agents load every session
+- **cost-optimizer**: Identifies unnecessary LLM token spend, unbounded polling/retries…
+- **database-reviewer**: Reviews schemas, queries, indexes and migrations for correctness…
+- **debugger**: Traces defects from symptom to root cause with hypotheses, evidence…
+- **dependency-auditor**: Audits dependencies for vulnerabilities, licenses, maintenance health…
+- **documentation-writer**: Keeps README, guides and API docs accurate to verified behavior, with…
+- **loop-operator**: Runs and supervises verified agent loops and races
+- **migration-reviewer**: Reviews database and state migrations for lock hazards, non-reversible…
+- **performance-engineer**: Finds measurable performance bottlenecks in algorithms, I/O, rendering…
+- **planner**: Turns a goal into a sequenced, reviewable implementation plan with…
+- **refactor-cleaner**: Removes dead code, duplication and needless complexity without…
+- **release-manager**: Prepares release readiness
+- **security-reviewer**: Reviews trust boundaries, auth, secrets, injection and unsafe defaults
+- **tdd-guide**: Drives changes test-first
+
+### Workflows
+
+Run a workflow by reading `.anvil/harness/commands/<name>.md`: `api-contract`, `api-design`, `build-fix`, `checkpoint`, `ci-review`, `code-review`, `concurrency-review`, `consult`, `context-budget`, `cost-review`, `cost`, `deps-audit`, `dockerfile-review`, `evolve`, `explain`, `guard`, `handoff`, `iac-review`, `instincts`, `k8s-review`, `learn`, `loop`, `mcp-sync`, `migration-review`, `oauth-check`, `plan`, `race`, `refactor-clean`, `release-check`, `review-pr`, `scorecard`, `security-review`, `security-scan`, `shield`, `spec`, `stripe-check`, `tdd`, `test-coverage`, `update-docs`, `verify`.
+<!-- anvil:end -->

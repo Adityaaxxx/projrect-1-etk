@@ -1,0 +1,1680 @@
+{
+  "schemaVersion": 2,
+  "anvilVersion": "2.7.0",
+  "installedAt": "2026-12-14T16:54:35.107Z",
+  "profile": "standard",
+  "targets": [
+    "claude",
+    "cursor",
+    "codex"
+  ],
+  "languages": [],
+  "files": [
+    {
+      "path": ".anvil/harness/agents/api-contract-reviewer.md",
+      "sha256": "ebda09b34fd9ec4c1ab70196124d3530443be006456c871e06f35c027183e169",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:api-contract-reviewer"
+    },
+    {
+      "path": ".anvil/harness/agents/api-designer.md",
+      "sha256": "cb015bec4c61a7f51da0a8dddfef485ecefa5d697c3c28339f0a1b84319dd070",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:api-designer"
+    },
+    {
+      "path": ".anvil/harness/agents/architect.md",
+      "sha256": "c96a6e306477fd16ed013af6f267946b451d79dbd1e18c5ef1d5b6de02a80b55",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:architect"
+    },
+    {
+      "path": ".anvil/harness/agents/build-error-resolver.md",
+      "sha256": "4c337e287a137e4dd99283f77ce65dff31b0ee7c52b75aa1eddec7153e43fc29",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:build-error-resolver"
+    },
+    {
+      "path": ".anvil/harness/agents/ci-security-reviewer.md",
+      "sha256": "f4e1a7e91019823c3360f6e4e78736f3583ebab7018fed3e22b7c652719483ab",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:ci-security-reviewer"
+    },
+    {
+      "path": ".anvil/harness/agents/code-reviewer.md",
+      "sha256": "4e987e5a5c0dd113521716117823a21d335aa66750ca598c9d7fd139ba11f072",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:code-reviewer"
+    },
+    {
+      "path": ".anvil/harness/agents/concurrency-reviewer.md",
+      "sha256": "1095686ed4891c2fa8d9207f7cc8f91501dad7d5f8b4e89b77a83bd8d24c186f",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:concurrency-reviewer"
+    },
+    {
+      "path": ".anvil/harness/agents/context-optimizer.md",
+      "sha256": "a85e28ced4ab0c437171f682349484d18101727ed2379e8762afd1da2975232e",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:context-optimizer"
+    },
+    {
+      "path": ".anvil/harness/agents/cost-optimizer.md",
+      "sha256": "4d2d4880b75a06e18b1b95a696156074724b0dd0b18f740e76cbae7bcb6bd103",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:cost-optimizer"
+    },
+    {
+      "path": ".anvil/harness/agents/database-reviewer.md",
+      "sha256": "0b83a995b19883307b0b739f0e82bc96d56b6bb8a165d6abfdcd70863a1271fe",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:database-reviewer"
+    },
+    {
+      "path": ".anvil/harness/agents/debugger.md",
+      "sha256": "85a4c6c9b041f2a813b2bb1b0e161d752f7aafd83b845fff495650eb5d5ac509",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:debugger"
+    },
+    {
+      "path": ".anvil/harness/agents/dependency-auditor.md",
+      "sha256": "17d254131a52584f9d92934d5851228cf6a6b2697fa85a7129730c07c963f0a4",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:dependency-auditor"
+    },
+    {
+      "path": ".anvil/harness/agents/documentation-writer.md",
+      "sha256": "a0f80483d152443294a2b46ad684bc99f48f0337beea5f0d6fdfe1150c67f7ef",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:documentation-writer"
+    },
+    {
+      "path": ".anvil/harness/agents/loop-operator.md",
+      "sha256": "fb09054a5ace1320c04c30d516fc3c06a1a1fa3ef446c2409ccf0df6369a17c9",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:loop-operator"
+    },
+    {
+      "path": ".anvil/harness/agents/migration-reviewer.md",
+      "sha256": "e2726a36c49d08a5f3810e0e083d8686d76076853cb57bea5eab42c2feae9651",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:migration-reviewer"
+    },
+    {
+      "path": ".anvil/harness/agents/performance-engineer.md",
+      "sha256": "cba0b384baeaace06f456c8af1bb3feb03e9d37b16d96f3789daa96fc0a9d908",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:performance-engineer"
+    },
+    {
+      "path": ".anvil/harness/agents/planner.md",
+      "sha256": "24a78243440ab8b6f60dd0106e6dfc8c350b7210a62ed4d1bb0163e5dc9fbc77",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:planner"
+    },
+    {
+      "path": ".anvil/harness/agents/refactor-cleaner.md",
+      "sha256": "4cc4a4e6f72920c906121ad7f25bc526f23103dcc7f803bf0d771711984296dd",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:refactor-cleaner"
+    },
+    {
+      "path": ".anvil/harness/agents/release-manager.md",
+      "sha256": "a896984c505f1f1449447209cae4f8e62a2a5b000e95e6e564936172ac49749b",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:release-manager"
+    },
+    {
+      "path": ".anvil/harness/agents/security-reviewer.md",
+      "sha256": "3100156479037229d6d8f3ab6641a8cc5bb4580e83703e25f9d39a30bbb9d362",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:security-reviewer"
+    },
+    {
+      "path": ".anvil/harness/agents/tdd-guide.md",
+      "sha256": "6012f18ed1cc0631f31516105455b59b1766503ad8b55a0253140a11caca44ee",
+      "targets": [
+        "codex"
+      ],
+      "item": "agent:tdd-guide"
+    },
+    {
+      "path": ".anvil/harness/commands/api-contract.md",
+      "sha256": "b839d244faaac5fc2098963b257594a4095d1e22b80c9ebdc2e20100af76bf0e",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:api-contract"
+    },
+    {
+      "path": ".anvil/harness/commands/api-design.md",
+      "sha256": "3a62278f330b73095f0809aa7a23ce4559e2fa77dd3a84bba5cb839a8f8e1118",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:api-design"
+    },
+    {
+      "path": ".anvil/harness/commands/build-fix.md",
+      "sha256": "a19fc4f3a84fe58bb6fd32dd5064ac7a604969247824e8615782a2d5e17ffbaa",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:build-fix"
+    },
+    {
+      "path": ".anvil/harness/commands/checkpoint.md",
+      "sha256": "c66bdfa5ceb2c353863bdd58b8b626a58e5c1110bcafadeee4fa59b5ac167f5d",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:checkpoint"
+    },
+    {
+      "path": ".anvil/harness/commands/ci-review.md",
+      "sha256": "0ba057974693c15b0b056fcb71b08fc5779355a8dff5846f3187e282fe7c782c",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:ci-review"
+    },
+    {
+      "path": ".anvil/harness/commands/code-review.md",
+      "sha256": "9268c6912ca38dd44ac5a24d92b5ab0eb493f5fea97938e2a907f2b5d0ce74e4",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:code-review"
+    },
+    {
+      "path": ".anvil/harness/commands/concurrency-review.md",
+      "sha256": "bb04370902ef50e91339b4850d8dffe95ae68784504a89083208909ec3abcb92",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:concurrency-review"
+    },
+    {
+      "path": ".anvil/harness/commands/consult.md",
+      "sha256": "506b63129b3f258cace17c6520ae8087fb80ddfd34c2b3e0cb90c7572c18a8a7",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:consult"
+    },
+    {
+      "path": ".anvil/harness/commands/context-budget.md",
+      "sha256": "21ef7c32533a2990e8e80f7c664c1b5efd8c3a52176e250e2a9db0558f7bb69b",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:context-budget"
+    },
+    {
+      "path": ".anvil/harness/commands/cost-review.md",
+      "sha256": "23b88559dfa9498f7d44f876d70dbf257d33292dd6caa7acc1fcd4621c13be68",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:cost-review"
+    },
+    {
+      "path": ".anvil/harness/commands/cost.md",
+      "sha256": "6026b017de5b7570d5e5c13284eda65bb470c8a71163827db99f61464bac12de",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:cost"
+    },
+    {
+      "path": ".anvil/harness/commands/deps-audit.md",
+      "sha256": "a16ef55e6250e04673556875ce5bce029c499b08d872a13291fd5e50d5995c7d",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:deps-audit"
+    },
+    {
+      "path": ".anvil/harness/commands/dockerfile-review.md",
+      "sha256": "769202f2f897af8ebdd4b289ea508151fa6087ac0fa973759ecf6284cbdb0ba4",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:dockerfile-review"
+    },
+    {
+      "path": ".anvil/harness/commands/evolve.md",
+      "sha256": "8feaaa44e8f30ac36c1a8fd3ebae7937e5792f8cff5262d6d17e39a8dd16a2e5",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:evolve"
+    },
+    {
+      "path": ".anvil/harness/commands/explain.md",
+      "sha256": "994a11d44c008e875d6068564c6815c2dd459828686de3bfc0df7d8a64fa2888",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:explain"
+    },
+    {
+      "path": ".anvil/harness/commands/guard.md",
+      "sha256": "19ce2f30ff6e342bd5e8a0d56a64e7b736fe610ed2548580620ef90291abaf97",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:guard"
+    },
+    {
+      "path": ".anvil/harness/commands/handoff.md",
+      "sha256": "33ae3f0ab9c54e4a49099a5a6e53451defd2a7861a97529330fb45ac7a8d909d",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:handoff"
+    },
+    {
+      "path": ".anvil/harness/commands/iac-review.md",
+      "sha256": "e9c5b0e7eb021f6826b3f20ee5ac5e6319f534a5f84c6d45c0dd7b5f63a84cd0",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:iac-review"
+    },
+    {
+      "path": ".anvil/harness/commands/instincts.md",
+      "sha256": "865982caa3183b7e7193208fd19c475c8af4316d1d10d4eb35b81363074173ef",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:instincts"
+    },
+    {
+      "path": ".anvil/harness/commands/k8s-review.md",
+      "sha256": "d896955c9c4373923a9589c79f8807a2618a83212d9bf13069b1b7b13abc8b0d",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:k8s-review"
+    },
+    {
+      "path": ".anvil/harness/commands/learn.md",
+      "sha256": "77092f9c305acad81f77749d75822c40a81599915da06eccb85f35dcc56add23",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:learn"
+    },
+    {
+      "path": ".anvil/harness/commands/loop.md",
+      "sha256": "298d1c11cb211a817f70f2fb3f83c57beefb53a179d5b39cd7f6c8243bf39de4",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:loop"
+    },
+    {
+      "path": ".anvil/harness/commands/mcp-sync.md",
+      "sha256": "a53d7bb3742f3290c9ca74062d0e2e821bb9bd9046fcad748b91151c0d5eeda3",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:mcp-sync"
+    },
+    {
+      "path": ".anvil/harness/commands/migration-review.md",
+      "sha256": "f3e680285536c31f3e25dd87b654c706dc7a0036f398aa3383d6e5f68e13ea63",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:migration-review"
+    },
+    {
+      "path": ".anvil/harness/commands/oauth-check.md",
+      "sha256": "f9802b28302477ce10825c350752e08e7eea2d4869bae0d61db8ac6a520d271d",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:oauth-check"
+    },
+    {
+      "path": ".anvil/harness/commands/plan.md",
+      "sha256": "55b2f1f5da812610e3bdfff2cfe3fa4a4a9878c18f14f483e216997758150ba4",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:plan"
+    },
+    {
+      "path": ".anvil/harness/commands/race.md",
+      "sha256": "7ce82082cf89070ff1555a7bd71037cf02d85249adf494106ca2d8b461a36613",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:race"
+    },
+    {
+      "path": ".anvil/harness/commands/refactor-clean.md",
+      "sha256": "c2ed2b841cbc5eaec837d96ebfee766c9b103fd2599d6f960ba8274836dd9155",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:refactor-clean"
+    },
+    {
+      "path": ".anvil/harness/commands/release-check.md",
+      "sha256": "4c961d2b9311008a58c2f8584774a55023539441f5a56422d501f5800675afb6",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:release-check"
+    },
+    {
+      "path": ".anvil/harness/commands/review-pr.md",
+      "sha256": "9b2cfae0a00499405dd21bde2dceff54067f81868abc08c273f0e9c3e0f2236b",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:review-pr"
+    },
+    {
+      "path": ".anvil/harness/commands/scorecard.md",
+      "sha256": "51e178164007bd3584b57bf73308f4d352abe463a7986bad95b948ae89c87063",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:scorecard"
+    },
+    {
+      "path": ".anvil/harness/commands/security-review.md",
+      "sha256": "3bdb2d969d57af497beecf022e11969981793f3e468ec1c29e366eb1bfd196fb",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:security-review"
+    },
+    {
+      "path": ".anvil/harness/commands/security-scan.md",
+      "sha256": "776dc66395250f04364fa47f2a4f16a9d20d15a0c01303c9ec36332f630e0ffe",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:security-scan"
+    },
+    {
+      "path": ".anvil/harness/commands/shield.md",
+      "sha256": "f1907372c97ac75a0501ee710714279ce705c7ec7db43370461acaf939179174",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:shield"
+    },
+    {
+      "path": ".anvil/harness/commands/spec.md",
+      "sha256": "7ab10da5de73f38edc9a16642b278db9ddebe2fc1d27b74c7707b67bf6087e13",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:spec"
+    },
+    {
+      "path": ".anvil/harness/commands/stripe-check.md",
+      "sha256": "b1e9ac0a1dcb6c42f556ada3b65e4d0fea9dbe9a7e3355e278ad499d8d038879",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:stripe-check"
+    },
+    {
+      "path": ".anvil/harness/commands/tdd.md",
+      "sha256": "d3323dce0795794689b55371c5e6a2aa82fa795c80754bfa1a1edcbca8b87355",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:tdd"
+    },
+    {
+      "path": ".anvil/harness/commands/test-coverage.md",
+      "sha256": "06eea67dc0724eaf958c02748a76fd9a624d75be4f514822e74afced1f6ea514",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:test-coverage"
+    },
+    {
+      "path": ".anvil/harness/commands/update-docs.md",
+      "sha256": "fd73b8cad750b3be0f5289fb6e7ad9b29c01ea339d0398f67342d962d8ea9ac8",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:update-docs"
+    },
+    {
+      "path": ".anvil/harness/commands/verify.md",
+      "sha256": "dbc4dd59db56ed1f1e5656c31aa8500147edb9f77fd8d24449f08e4fc6fcbb75",
+      "targets": [
+        "codex"
+      ],
+      "item": "command:verify"
+    },
+    {
+      "path": ".anvil/harness/rules/common/agents.md",
+      "sha256": "cefaa78060b78d896ad1f7f13b90b8e6f6da18af00a80062d84a9a1d198dbf45",
+      "targets": [
+        "codex"
+      ],
+      "item": "rule:common/agents"
+    },
+    {
+      "path": ".anvil/harness/rules/common/coding-style.md",
+      "sha256": "ad97fbc56c59169eef1c095004b170135ab9d4ce95203640cd86b4db630aff23",
+      "targets": [
+        "codex"
+      ],
+      "item": "rule:common/coding-style"
+    },
+    {
+      "path": ".anvil/harness/rules/common/documentation.md",
+      "sha256": "b1089160a1d91fabf589bdf486dbc399f5b7c3c9e798a5d93120a31c47dd680a",
+      "targets": [
+        "codex"
+      ],
+      "item": "rule:common/documentation"
+    },
+    {
+      "path": ".anvil/harness/rules/common/evidence.md",
+      "sha256": "637e9fe4306947d102d447f5fba2473e1420346ea4d262ee8ca110f7fef3c800",
+      "targets": [
+        "codex"
+      ],
+      "item": "rule:common/evidence"
+    },
+    {
+      "path": ".anvil/harness/rules/common/git.md",
+      "sha256": "d3363a8a6fe24aa736716bb1df92f7ea0d39e6fc2299af4081b4dd3cafd534b4",
+      "targets": [
+        "codex"
+      ],
+      "item": "rule:common/git"
+    },
+    {
+      "path": ".anvil/harness/rules/common/performance.md",
+      "sha256": "43e71f232d3ea614a44bd25cdd92452dc639ec5a36e535430368e494d3c6a9a8",
+      "targets": [
+        "codex"
+      ],
+      "item": "rule:common/performance"
+    },
+    {
+      "path": ".anvil/harness/rules/common/security.md",
+      "sha256": "08f3914c762e49bae56e0c768870ecc6af306bd6875a4836795c2308ffba3024",
+      "targets": [
+        "codex"
+      ],
+      "item": "rule:common/security"
+    },
+    {
+      "path": ".anvil/harness/rules/common/testing.md",
+      "sha256": "fca69ea7415db51418386be72aed5b74c969f1241be9fb0a4ecf91713b87e4ec",
+      "targets": [
+        "codex"
+      ],
+      "item": "rule:common/testing"
+    },
+    {
+      "path": ".claude/agents/anvil-api-contract-reviewer.md",
+      "sha256": "5623f85e02352de025176ab73ff4b0a1be377080a4aa47d6e68ed8c9b7ac5d5b",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:api-contract-reviewer"
+    },
+    {
+      "path": ".claude/agents/anvil-api-designer.md",
+      "sha256": "9129f5331594caf5a7a7d1cf9d3481dd48a591e3e86016f1bd7844bbc2fa1b22",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:api-designer"
+    },
+    {
+      "path": ".claude/agents/anvil-architect.md",
+      "sha256": "e55ed035629b2f13c49ca9e91c3991403bfdac1fdbd9e6a8b17d37bd47d79942",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:architect"
+    },
+    {
+      "path": ".claude/agents/anvil-build-error-resolver.md",
+      "sha256": "208e3703d84fe83aaf4bbff802987f1ad82d6d49d342c4238955c7f71368f466",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:build-error-resolver"
+    },
+    {
+      "path": ".claude/agents/anvil-ci-security-reviewer.md",
+      "sha256": "0d1cbae0e1c54127afbd3ddec2c032ca3b3c391e9a3557a1f31826c17f8df010",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:ci-security-reviewer"
+    },
+    {
+      "path": ".claude/agents/anvil-code-reviewer.md",
+      "sha256": "90e7834eefe95813773c74cb8fd0ab957e2f520f991daa38bb625788307b7b6f",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:code-reviewer"
+    },
+    {
+      "path": ".claude/agents/anvil-concurrency-reviewer.md",
+      "sha256": "7312eabda91f70cbd7cfd9f32dcf808e73df08c0fd40cb6e87f0834cc8cd91b1",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:concurrency-reviewer"
+    },
+    {
+      "path": ".claude/agents/anvil-context-optimizer.md",
+      "sha256": "5a001beebfb0bcbb5841a44276e3204fbf6801467c9b5c425a8f3c12d0870f98",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:context-optimizer"
+    },
+    {
+      "path": ".claude/agents/anvil-cost-optimizer.md",
+      "sha256": "a3868c12ad75f79200da81f9b8970684fb1c0fc5526a8400542451722d9b571c",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:cost-optimizer"
+    },
+    {
+      "path": ".claude/agents/anvil-database-reviewer.md",
+      "sha256": "e21995ad3266ec8eed908ddf931d92ca8c8be1cc3052e0aeaba5854c58d025f9",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:database-reviewer"
+    },
+    {
+      "path": ".claude/agents/anvil-debugger.md",
+      "sha256": "a24188ff33a06e46a42e767edc2bec2faf54393a1c1ba36ced6e7ca9459d88a2",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:debugger"
+    },
+    {
+      "path": ".claude/agents/anvil-dependency-auditor.md",
+      "sha256": "fd4131733e75167ba8e52cb59d141c5a7861fc094fcdef6e06a6b75135a728de",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:dependency-auditor"
+    },
+    {
+      "path": ".claude/agents/anvil-documentation-writer.md",
+      "sha256": "2e3f48c12452c366da40e068814102698e2d0908dac3ef895817340475d67de1",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:documentation-writer"
+    },
+    {
+      "path": ".claude/agents/anvil-loop-operator.md",
+      "sha256": "7c5fd56f961df1d435dd472304c1c60693e6fd1a22326bf3cd080d48db8959d1",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:loop-operator"
+    },
+    {
+      "path": ".claude/agents/anvil-migration-reviewer.md",
+      "sha256": "9c855e5e4aafe919125f37fb18a94d1923d40c1a5ae9283a0705fe8b0ca3cb45",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:migration-reviewer"
+    },
+    {
+      "path": ".claude/agents/anvil-performance-engineer.md",
+      "sha256": "f971de469c592861d6486e3d7281cdf33299a7a442f9efa04e26ae664e9304c4",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:performance-engineer"
+    },
+    {
+      "path": ".claude/agents/anvil-planner.md",
+      "sha256": "88547616d212a1457d5e09db117ed8d4cac345d917ea49c78243e7ef50553633",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:planner"
+    },
+    {
+      "path": ".claude/agents/anvil-refactor-cleaner.md",
+      "sha256": "d488b772e2a8536961693fa1f16114e9d9b8a8c3ee9cecb85bdbb91d43992ee2",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:refactor-cleaner"
+    },
+    {
+      "path": ".claude/agents/anvil-release-manager.md",
+      "sha256": "873c98d7f28eb522e9720117cf0e82b46f5a39bdd372c52500b43b77b7e262a5",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:release-manager"
+    },
+    {
+      "path": ".claude/agents/anvil-security-reviewer.md",
+      "sha256": "d339357167542f9853565fa6625bb160f56d0ab73959cb5c307b646223ebddca",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:security-reviewer"
+    },
+    {
+      "path": ".claude/agents/anvil-tdd-guide.md",
+      "sha256": "071290e303e315902de55a4c99ffbcbee360bd695a9d8370479b0a2a89b89db6",
+      "targets": [
+        "claude"
+      ],
+      "item": "agent:tdd-guide"
+    },
+    {
+      "path": ".claude/commands/anvil/api-contract.md",
+      "sha256": "adda74ca5bf038e7d0c7077b246a769116cf60392f6c70f569ee3e1f38911e98",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:api-contract"
+    },
+    {
+      "path": ".claude/commands/anvil/api-design.md",
+      "sha256": "e23bd9ce69b114dc722104e825d0072eae648b6b1f856aaa079860ec6b60c1f2",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:api-design"
+    },
+    {
+      "path": ".claude/commands/anvil/build-fix.md",
+      "sha256": "178822b3a2869144078f0d407710215b70a0caad1ee532cda6dd886aa3229186",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:build-fix"
+    },
+    {
+      "path": ".claude/commands/anvil/checkpoint.md",
+      "sha256": "7f2e79521583c65935205e947261930e09bc15800b12415cf6ca905676d8c55f",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:checkpoint"
+    },
+    {
+      "path": ".claude/commands/anvil/ci-review.md",
+      "sha256": "51a2d64a97ba4599c5a797bf691bd11f58bbd12456f09c7e03c130b51faadfc8",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:ci-review"
+    },
+    {
+      "path": ".claude/commands/anvil/code-review.md",
+      "sha256": "c4c4bc90e708d421d61cc9db6623f5076834a791e6fa80b38408da86f25e3413",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:code-review"
+    },
+    {
+      "path": ".claude/commands/anvil/concurrency-review.md",
+      "sha256": "cc48d8916f9ce458abfa529145e202869823822294c9e521f39e9a7ebf0eedb8",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:concurrency-review"
+    },
+    {
+      "path": ".claude/commands/anvil/consult.md",
+      "sha256": "3312ab0c1197ffda23f2a2fec5554f1b8ccbd2a4bd09e891f008b3a8fd2ede17",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:consult"
+    },
+    {
+      "path": ".claude/commands/anvil/context-budget.md",
+      "sha256": "8677c8dc741e32a3ef969a1668cefc9c0b1c918ac0a91e65cfea25e86daa9576",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:context-budget"
+    },
+    {
+      "path": ".claude/commands/anvil/cost-review.md",
+      "sha256": "376680db8f5507eb654c1adc39e5f7842d64b329e776296a3833bc73ed67c39f",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:cost-review"
+    },
+    {
+      "path": ".claude/commands/anvil/cost.md",
+      "sha256": "af19c1a67ca9043814b8cffb899881bc3cabdea6ec22672b14741b52f4ce52be",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:cost"
+    },
+    {
+      "path": ".claude/commands/anvil/deps-audit.md",
+      "sha256": "fffb7d247acfda8a9f970caa4956b626996003e7ea894b90f0746c187d87c2f4",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:deps-audit"
+    },
+    {
+      "path": ".claude/commands/anvil/dockerfile-review.md",
+      "sha256": "211db3c7eb7af1cc6d9f188f3423fc45a867eee471dfa0a9865d0965c339dd4a",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:dockerfile-review"
+    },
+    {
+      "path": ".claude/commands/anvil/evolve.md",
+      "sha256": "e0fd0152906d45c021ae7c1951e285fd891a794c5b939c4f6cada5bc185931f9",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:evolve"
+    },
+    {
+      "path": ".claude/commands/anvil/explain.md",
+      "sha256": "e3199affecab39ca0388a78eaefc4d0528bdea161268f2770f1b1317b75cff9a",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:explain"
+    },
+    {
+      "path": ".claude/commands/anvil/guard.md",
+      "sha256": "615c22d6b5afd8fb836309fbd5b3eca6bbbcc7525fba0f043c237f7b47a2d43f",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:guard"
+    },
+    {
+      "path": ".claude/commands/anvil/handoff.md",
+      "sha256": "bf7ac02c07cdc9694bb5cbffd12c7c64809306f46eba1db2a7061f85f30fc15c",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:handoff"
+    },
+    {
+      "path": ".claude/commands/anvil/iac-review.md",
+      "sha256": "af616d3b12dde244cdd6040925dc1711174f3cf901bff0c5bac85a61fc8b95cf",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:iac-review"
+    },
+    {
+      "path": ".claude/commands/anvil/instincts.md",
+      "sha256": "cd85423f41bf784855d253c1a0d8380a21d59117086c9701903ef2139f2e2d88",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:instincts"
+    },
+    {
+      "path": ".claude/commands/anvil/k8s-review.md",
+      "sha256": "71479179effd629db31d2c704995456acf4c78ba0ec94ecdaa37292d1856458b",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:k8s-review"
+    },
+    {
+      "path": ".claude/commands/anvil/learn.md",
+      "sha256": "c03425ce0cd292f7e3c96a0c69cd03c9aa5003553c99b8615d53f6d02c4e06d1",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:learn"
+    },
+    {
+      "path": ".claude/commands/anvil/loop.md",
+      "sha256": "88e96f5a0a9cfe7e09effdf3c161e2616bbce2f1fcad1dab24b8940300f45f73",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:loop"
+    },
+    {
+      "path": ".claude/commands/anvil/mcp-sync.md",
+      "sha256": "084e29346105d0212d2deff73f3ebd7030934926f633af14e54f0415fadf6762",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:mcp-sync"
+    },
+    {
+      "path": ".claude/commands/anvil/migration-review.md",
+      "sha256": "d3f8ca10d6092599d60c7a9539682b43dcd6f8d888f23e836744893c37157ab7",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:migration-review"
+    },
+    {
+      "path": ".claude/commands/anvil/oauth-check.md",
+      "sha256": "3d75bdc1091f6bc2a649038670e4b94465d11417985d9e480fff9589503dcf2f",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:oauth-check"
+    },
+    {
+      "path": ".claude/commands/anvil/plan.md",
+      "sha256": "592b9b1c54a491a80f672cd0d4d62d8800319ac5aae472f9350ba9d2ac742598",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:plan"
+    },
+    {
+      "path": ".claude/commands/anvil/race.md",
+      "sha256": "0f8b597d85ab0915c4b9091dfb8fc2bf36e7b956c553412ce1a8f54b77ba4dee",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:race"
+    },
+    {
+      "path": ".claude/commands/anvil/refactor-clean.md",
+      "sha256": "4d81902443347c9a06de6ab8dcf23a2c87ed1d6b2457cc5dbc930cae5615f58d",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:refactor-clean"
+    },
+    {
+      "path": ".claude/commands/anvil/release-check.md",
+      "sha256": "5a9b282935c3e7d520ad86767dc548a1d09e8b1da6fe7befe6d98e8eb91157d5",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:release-check"
+    },
+    {
+      "path": ".claude/commands/anvil/review-pr.md",
+      "sha256": "ece818a2a3e16f09ebd76655d4d187e24bc70605276df259c2e6ddb3844ae0ac",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:review-pr"
+    },
+    {
+      "path": ".claude/commands/anvil/scorecard.md",
+      "sha256": "4cedd0694e65c5fc7e12b169f9424d38fbf7072b5d9a691709c51cea62eb2c9b",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:scorecard"
+    },
+    {
+      "path": ".claude/commands/anvil/security-review.md",
+      "sha256": "71d83230dc017f437004bf0483d72efb332616438d4f3468454e17ffe6dbe564",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:security-review"
+    },
+    {
+      "path": ".claude/commands/anvil/security-scan.md",
+      "sha256": "7c55bcb35d8cb9f672bbd8f724d6a6dc63c31f150a8f8fe5fdf0e3bbacee0cc3",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:security-scan"
+    },
+    {
+      "path": ".claude/commands/anvil/shield.md",
+      "sha256": "15e706ed26a8fcefa23511b0e834e5a9116dd1cb55e8037521b2291cf619240d",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:shield"
+    },
+    {
+      "path": ".claude/commands/anvil/spec.md",
+      "sha256": "f5e26c8247fd33357426690e9b74b9caeec093fd32423beed17b8de8f127f27c",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:spec"
+    },
+    {
+      "path": ".claude/commands/anvil/stripe-check.md",
+      "sha256": "3fbdaa725b60b31ed3f1eceeaa8962a607a095435a58428de4d16b7e0c1e1175",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:stripe-check"
+    },
+    {
+      "path": ".claude/commands/anvil/tdd.md",
+      "sha256": "e08fdf25900bcf4be313ca80ea2fa34ada7b6594c25489ad7ccf611450037235",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:tdd"
+    },
+    {
+      "path": ".claude/commands/anvil/test-coverage.md",
+      "sha256": "d3f2f49ab394425803b4dd7328314ed0dfa94343635f5c5722b14df20fe13077",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:test-coverage"
+    },
+    {
+      "path": ".claude/commands/anvil/update-docs.md",
+      "sha256": "552a13b49c6677014ae87c614030f496c47ef8292c0024e78cfa8709c3335942",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:update-docs"
+    },
+    {
+      "path": ".claude/commands/anvil/verify.md",
+      "sha256": "6a97a4f90cd283fe4174db1ef2e29a68114d87b6369d3c7a12dbba01c0bc88ad",
+      "targets": [
+        "claude"
+      ],
+      "item": "command:verify"
+    },
+    {
+      "path": ".claude/rules/anvil/common/agents.md",
+      "sha256": "cefaa78060b78d896ad1f7f13b90b8e6f6da18af00a80062d84a9a1d198dbf45",
+      "targets": [
+        "claude"
+      ],
+      "item": "rule:common/agents"
+    },
+    {
+      "path": ".claude/rules/anvil/common/coding-style.md",
+      "sha256": "ad97fbc56c59169eef1c095004b170135ab9d4ce95203640cd86b4db630aff23",
+      "targets": [
+        "claude"
+      ],
+      "item": "rule:common/coding-style"
+    },
+    {
+      "path": ".claude/rules/anvil/common/documentation.md",
+      "sha256": "b1089160a1d91fabf589bdf486dbc399f5b7c3c9e798a5d93120a31c47dd680a",
+      "targets": [
+        "claude"
+      ],
+      "item": "rule:common/documentation"
+    },
+    {
+      "path": ".claude/rules/anvil/common/evidence.md",
+      "sha256": "637e9fe4306947d102d447f5fba2473e1420346ea4d262ee8ca110f7fef3c800",
+      "targets": [
+        "claude"
+      ],
+      "item": "rule:common/evidence"
+    },
+    {
+      "path": ".claude/rules/anvil/common/git.md",
+      "sha256": "d3363a8a6fe24aa736716bb1df92f7ea0d39e6fc2299af4081b4dd3cafd534b4",
+      "targets": [
+        "claude"
+      ],
+      "item": "rule:common/git"
+    },
+    {
+      "path": ".claude/rules/anvil/common/performance.md",
+      "sha256": "43e71f232d3ea614a44bd25cdd92452dc639ec5a36e535430368e494d3c6a9a8",
+      "targets": [
+        "claude"
+      ],
+      "item": "rule:common/performance"
+    },
+    {
+      "path": ".claude/rules/anvil/common/security.md",
+      "sha256": "08f3914c762e49bae56e0c768870ecc6af306bd6875a4836795c2308ffba3024",
+      "targets": [
+        "claude"
+      ],
+      "item": "rule:common/security"
+    },
+    {
+      "path": ".claude/rules/anvil/common/testing.md",
+      "sha256": "fca69ea7415db51418386be72aed5b74c969f1241be9fb0a4ecf91713b87e4ec",
+      "targets": [
+        "claude"
+      ],
+      "item": "rule:common/testing"
+    },
+    {
+      "path": ".cursor/commands/anvil-api-contract.md",
+      "sha256": "b839d244faaac5fc2098963b257594a4095d1e22b80c9ebdc2e20100af76bf0e",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:api-contract"
+    },
+    {
+      "path": ".cursor/commands/anvil-api-design.md",
+      "sha256": "3a62278f330b73095f0809aa7a23ce4559e2fa77dd3a84bba5cb839a8f8e1118",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:api-design"
+    },
+    {
+      "path": ".cursor/commands/anvil-build-fix.md",
+      "sha256": "a19fc4f3a84fe58bb6fd32dd5064ac7a604969247824e8615782a2d5e17ffbaa",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:build-fix"
+    },
+    {
+      "path": ".cursor/commands/anvil-checkpoint.md",
+      "sha256": "c66bdfa5ceb2c353863bdd58b8b626a58e5c1110bcafadeee4fa59b5ac167f5d",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:checkpoint"
+    },
+    {
+      "path": ".cursor/commands/anvil-ci-review.md",
+      "sha256": "0ba057974693c15b0b056fcb71b08fc5779355a8dff5846f3187e282fe7c782c",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:ci-review"
+    },
+    {
+      "path": ".cursor/commands/anvil-code-review.md",
+      "sha256": "9268c6912ca38dd44ac5a24d92b5ab0eb493f5fea97938e2a907f2b5d0ce74e4",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:code-review"
+    },
+    {
+      "path": ".cursor/commands/anvil-concurrency-review.md",
+      "sha256": "bb04370902ef50e91339b4850d8dffe95ae68784504a89083208909ec3abcb92",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:concurrency-review"
+    },
+    {
+      "path": ".cursor/commands/anvil-consult.md",
+      "sha256": "506b63129b3f258cace17c6520ae8087fb80ddfd34c2b3e0cb90c7572c18a8a7",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:consult"
+    },
+    {
+      "path": ".cursor/commands/anvil-context-budget.md",
+      "sha256": "21ef7c32533a2990e8e80f7c664c1b5efd8c3a52176e250e2a9db0558f7bb69b",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:context-budget"
+    },
+    {
+      "path": ".cursor/commands/anvil-cost-review.md",
+      "sha256": "23b88559dfa9498f7d44f876d70dbf257d33292dd6caa7acc1fcd4621c13be68",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:cost-review"
+    },
+    {
+      "path": ".cursor/commands/anvil-cost.md",
+      "sha256": "6026b017de5b7570d5e5c13284eda65bb470c8a71163827db99f61464bac12de",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:cost"
+    },
+    {
+      "path": ".cursor/commands/anvil-deps-audit.md",
+      "sha256": "a16ef55e6250e04673556875ce5bce029c499b08d872a13291fd5e50d5995c7d",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:deps-audit"
+    },
+    {
+      "path": ".cursor/commands/anvil-dockerfile-review.md",
+      "sha256": "769202f2f897af8ebdd4b289ea508151fa6087ac0fa973759ecf6284cbdb0ba4",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:dockerfile-review"
+    },
+    {
+      "path": ".cursor/commands/anvil-evolve.md",
+      "sha256": "8feaaa44e8f30ac36c1a8fd3ebae7937e5792f8cff5262d6d17e39a8dd16a2e5",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:evolve"
+    },
+    {
+      "path": ".cursor/commands/anvil-explain.md",
+      "sha256": "994a11d44c008e875d6068564c6815c2dd459828686de3bfc0df7d8a64fa2888",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:explain"
+    },
+    {
+      "path": ".cursor/commands/anvil-guard.md",
+      "sha256": "19ce2f30ff6e342bd5e8a0d56a64e7b736fe610ed2548580620ef90291abaf97",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:guard"
+    },
+    {
+      "path": ".cursor/commands/anvil-handoff.md",
+      "sha256": "33ae3f0ab9c54e4a49099a5a6e53451defd2a7861a97529330fb45ac7a8d909d",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:handoff"
+    },
+    {
+      "path": ".cursor/commands/anvil-iac-review.md",
+      "sha256": "e9c5b0e7eb021f6826b3f20ee5ac5e6319f534a5f84c6d45c0dd7b5f63a84cd0",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:iac-review"
+    },
+    {
+      "path": ".cursor/commands/anvil-instincts.md",
+      "sha256": "865982caa3183b7e7193208fd19c475c8af4316d1d10d4eb35b81363074173ef",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:instincts"
+    },
+    {
+      "path": ".cursor/commands/anvil-k8s-review.md",
+      "sha256": "d896955c9c4373923a9589c79f8807a2618a83212d9bf13069b1b7b13abc8b0d",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:k8s-review"
+    },
+    {
+      "path": ".cursor/commands/anvil-learn.md",
+      "sha256": "77092f9c305acad81f77749d75822c40a81599915da06eccb85f35dcc56add23",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:learn"
+    },
+    {
+      "path": ".cursor/commands/anvil-loop.md",
+      "sha256": "298d1c11cb211a817f70f2fb3f83c57beefb53a179d5b39cd7f6c8243bf39de4",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:loop"
+    },
+    {
+      "path": ".cursor/commands/anvil-mcp-sync.md",
+      "sha256": "a53d7bb3742f3290c9ca74062d0e2e821bb9bd9046fcad748b91151c0d5eeda3",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:mcp-sync"
+    },
+    {
+      "path": ".cursor/commands/anvil-migration-review.md",
+      "sha256": "f3e680285536c31f3e25dd87b654c706dc7a0036f398aa3383d6e5f68e13ea63",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:migration-review"
+    },
+    {
+      "path": ".cursor/commands/anvil-oauth-check.md",
+      "sha256": "f9802b28302477ce10825c350752e08e7eea2d4869bae0d61db8ac6a520d271d",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:oauth-check"
+    },
+    {
+      "path": ".cursor/commands/anvil-plan.md",
+      "sha256": "55b2f1f5da812610e3bdfff2cfe3fa4a4a9878c18f14f483e216997758150ba4",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:plan"
+    },
+    {
+      "path": ".cursor/commands/anvil-race.md",
+      "sha256": "7ce82082cf89070ff1555a7bd71037cf02d85249adf494106ca2d8b461a36613",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:race"
+    },
+    {
+      "path": ".cursor/commands/anvil-refactor-clean.md",
+      "sha256": "c2ed2b841cbc5eaec837d96ebfee766c9b103fd2599d6f960ba8274836dd9155",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:refactor-clean"
+    },
+    {
+      "path": ".cursor/commands/anvil-release-check.md",
+      "sha256": "4c961d2b9311008a58c2f8584774a55023539441f5a56422d501f5800675afb6",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:release-check"
+    },
+    {
+      "path": ".cursor/commands/anvil-review-pr.md",
+      "sha256": "9b2cfae0a00499405dd21bde2dceff54067f81868abc08c273f0e9c3e0f2236b",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:review-pr"
+    },
+    {
+      "path": ".cursor/commands/anvil-scorecard.md",
+      "sha256": "51e178164007bd3584b57bf73308f4d352abe463a7986bad95b948ae89c87063",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:scorecard"
+    },
+    {
+      "path": ".cursor/commands/anvil-security-review.md",
+      "sha256": "3bdb2d969d57af497beecf022e11969981793f3e468ec1c29e366eb1bfd196fb",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:security-review"
+    },
+    {
+      "path": ".cursor/commands/anvil-security-scan.md",
+      "sha256": "776dc66395250f04364fa47f2a4f16a9d20d15a0c01303c9ec36332f630e0ffe",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:security-scan"
+    },
+    {
+      "path": ".cursor/commands/anvil-shield.md",
+      "sha256": "f1907372c97ac75a0501ee710714279ce705c7ec7db43370461acaf939179174",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:shield"
+    },
+    {
+      "path": ".cursor/commands/anvil-spec.md",
+      "sha256": "7ab10da5de73f38edc9a16642b278db9ddebe2fc1d27b74c7707b67bf6087e13",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:spec"
+    },
+    {
+      "path": ".cursor/commands/anvil-stripe-check.md",
+      "sha256": "b1e9ac0a1dcb6c42f556ada3b65e4d0fea9dbe9a7e3355e278ad499d8d038879",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:stripe-check"
+    },
+    {
+      "path": ".cursor/commands/anvil-tdd.md",
+      "sha256": "d3323dce0795794689b55371c5e6a2aa82fa795c80754bfa1a1edcbca8b87355",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:tdd"
+    },
+    {
+      "path": ".cursor/commands/anvil-test-coverage.md",
+      "sha256": "06eea67dc0724eaf958c02748a76fd9a624d75be4f514822e74afced1f6ea514",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:test-coverage"
+    },
+    {
+      "path": ".cursor/commands/anvil-update-docs.md",
+      "sha256": "fd73b8cad750b3be0f5289fb6e7ad9b29c01ea339d0398f67342d962d8ea9ac8",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:update-docs"
+    },
+    {
+      "path": ".cursor/commands/anvil-verify.md",
+      "sha256": "dbc4dd59db56ed1f1e5656c31aa8500147edb9f77fd8d24449f08e4fc6fcbb75",
+      "targets": [
+        "cursor"
+      ],
+      "item": "command:verify"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-api-contract-reviewer.mdc",
+      "sha256": "9298ac67aeca932e47130341628103a5136ac6c7927068e67fd60fd84cad443f",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:api-contract-reviewer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-api-designer.mdc",
+      "sha256": "5011c48f29f5eb223e692ba9b35306ba0eecacda4487e50bad322f883d55bd94",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:api-designer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-architect.mdc",
+      "sha256": "d6b88512af6b00ddac45984723d5feb7d9b06f796195495593e1e7981e8c911a",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:architect"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-build-error-resolver.mdc",
+      "sha256": "26015ae746f703ca21799d0b41cc6d58ec41d6946a3448c83416c37fc11c14b1",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:build-error-resolver"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-ci-security-reviewer.mdc",
+      "sha256": "701f42c51971afa4b5ba5be20408dc06007e4d1d9569678ae7341ae2654e1aec",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:ci-security-reviewer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-code-reviewer.mdc",
+      "sha256": "42bef77f7a4b76804eb381d5e6315b68656ad7d11ab9f5f676821b100f135c4a",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:code-reviewer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-concurrency-reviewer.mdc",
+      "sha256": "5bc09ed81b9fa339c76933d4bf2063015ac1b43e6f51b8df02f18297ac87aa39",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:concurrency-reviewer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-context-optimizer.mdc",
+      "sha256": "87a2279560dc41391a8bfe2a47d7441b04080537a385c389ef236ced72561dda",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:context-optimizer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-cost-optimizer.mdc",
+      "sha256": "769a856fded0f640559b71716cd56bc53fca3028b0d3011fe14edfc79c4d3f5e",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:cost-optimizer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-database-reviewer.mdc",
+      "sha256": "d754fc15168405dbad06319e9e98817e1619bfe509615e02f0ad45bff3fb2da7",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:database-reviewer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-debugger.mdc",
+      "sha256": "48de01a0c10325634cfd78a31a1149de763d2508df2a474dab4bcccf64acb006",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:debugger"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-dependency-auditor.mdc",
+      "sha256": "dcf3cf37291dbfe2520199366542166ffb2c87a039117bb1893e68c4292f7637",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:dependency-auditor"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-documentation-writer.mdc",
+      "sha256": "674fb182514e8506fdaa831d5b532d997449df0080f8ffcfcc1d929b8d8cc936",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:documentation-writer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-loop-operator.mdc",
+      "sha256": "3396b691345363c0d14cd99919eabe4fae8c78067b0cadbe1032cc443cce96c3",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:loop-operator"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-migration-reviewer.mdc",
+      "sha256": "5a7249b6238a40792784f47a76ee0afdbe335d3ee68be73bc0c540af534ecfe8",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:migration-reviewer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-performance-engineer.mdc",
+      "sha256": "021f3e22a9b0cb05b8b9488b4af2001005a95109afedd5d4269913050d875f12",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:performance-engineer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-planner.mdc",
+      "sha256": "72ffadae6df0f37f7c5071061fc6d1dcd9eb83d5bc34ee0a9c663f2c0dc2cec8",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:planner"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-refactor-cleaner.mdc",
+      "sha256": "a6a914f2bfa40845fc2103907eade7f4a5916d1663df7ae51adb9d76a43ce08c",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:refactor-cleaner"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-release-manager.mdc",
+      "sha256": "9c74721635190d3dc955c01dcdefabea5f24f0664cd055d0f25bd151e41a1fa9",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:release-manager"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-security-reviewer.mdc",
+      "sha256": "796bcd982bc0a7fe14c6230e74fb0b0b607858ab6776621a75e1fb5f30090c20",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:security-reviewer"
+    },
+    {
+      "path": ".cursor/rules/anvil-agent-tdd-guide.mdc",
+      "sha256": "bbbfec84f25ec86b45d236abea2161fce9ffd4478aaa6e3598bfc7787af4b6fe",
+      "targets": [
+        "cursor"
+      ],
+      "item": "agent:tdd-guide"
+    },
+    {
+      "path": ".cursor/rules/anvil-common-agents.mdc",
+      "sha256": "c76ae13a65d40cdb1c5492f3875a6b4a4b69b6b2f8f178220405ad5fee91251f",
+      "targets": [
+        "cursor"
+      ],
+      "item": "rule:common/agents"
+    },
+    {
+      "path": ".cursor/rules/anvil-common-coding-style.mdc",
+      "sha256": "1d1f28410c982a78b75990b11ca767c5376880d40b54dbd32ca6bddee2bef487",
+      "targets": [
+        "cursor"
+      ],
+      "item": "rule:common/coding-style"
+    },
+    {
+      "path": ".cursor/rules/anvil-common-documentation.mdc",
+      "sha256": "e1dd90c9e4d819afc50e5baf6155286654af33cb71c551c7c437b0c39e73ce14",
+      "targets": [
+        "cursor"
+      ],
+      "item": "rule:common/documentation"
+    },
+    {
+      "path": ".cursor/rules/anvil-common-evidence.mdc",
+      "sha256": "ca9029b6bf1d0399c62d9c12e1801189dbebca6d709bece323ecbd11964b6c14",
+      "targets": [
+        "cursor"
+      ],
+      "item": "rule:common/evidence"
+    },
+    {
+      "path": ".cursor/rules/anvil-common-git.mdc",
+      "sha256": "611a67f59170fa2ab481d2c047360d78dc69b9a80897cc3f7be7649abc43cec1",
+      "targets": [
+        "cursor"
+      ],
+      "item": "rule:common/git"
+    },
+    {
+      "path": ".cursor/rules/anvil-common-performance.mdc",
+      "sha256": "ad34bc6ad2a95b6e65dbcf2ec59d7e6a50fe354ba2d27d8b7d2d75522b6cca40",
+      "targets": [
+        "cursor"
+      ],
+      "item": "rule:common/performance"
+    },
+    {
+      "path": ".cursor/rules/anvil-common-security.mdc",
+      "sha256": "3b870e22b96d8e629b36bb0effc9b82e49567f8b139719d2fa34839cfbccb4ca",
+      "targets": [
+        "cursor"
+      ],
+      "item": "rule:common/security"
+    },
+    {
+      "path": ".cursor/rules/anvil-common-testing.mdc",
+      "sha256": "fef92f1d9b6d6bb3fb7f56ce6cb98e1034baaa312e2e42851000b894edbd1f4e",
+      "targets": [
+        "cursor"
+      ],
+      "item": "rule:common/testing"
+    }
+  ],
+  "blocks": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "547f701444119e20b7cebedc2f4426f3020ca6439169e8defc7cd26a00aef7b3",
+      "targets": [
+        "codex"
+      ],
+      "createdFile": true
+    }
+  ]
+}
